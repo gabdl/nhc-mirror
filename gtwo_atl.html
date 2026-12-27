@@ -594,30 +594,148 @@ document.addEventListener('DOMContentLoaded', function() {
 
     <!-- 1. Stripped height-4/overflow-hidden and added inline grid settings -->
     <div id="gtwo-menu-container" class="width-full bg-primary-lighter" style="display: grid; grid-template-columns: 1fr; grid-template-rows: 1fr;">
-
-      <!-- Updated "None" state container to mimic the multi-line mobile grid -->
+      
       <div id="menu-atl-2d0" class="gtwo-menu width-full pointer-events-none opacity-0 z-0" style="grid-column: 1; grid-row: 1;">
+        
         <div class="display-flex flex-column tablet:flex-row flex-align-center flex-justify-center padding-y-05 font-sans-sm">
-          
-          <!-- Stays on Line 1 on mobile -->
-          <span class="text-bold tablet:margin-right-1 margin-bottom-1 tablet:margin-bottom-0">Disturbances:</span>
-          
-          <!-- Drops to Line 2 on mobile with identical vertical spacing as the buttons -->
-          <span class="text-bold margin-bottom-1 tablet:margin-bottom-0">None</span>
-          
+          <span class="text-bold tablet:margin-right-1 margin-bottom-1">Disturbances:</span>
+          <div class="display-flex flex-wrap flex-justify-center margin-bottom-1 tablet:margin-bottom-0">
+            
+              
+              
+              
+            
+          <button
+            id="dist-btn-0"
+            class="usa-button usa-button--unstyled margin-right-1 margin-bottom-1 text-no-underline padding-x-1 padding-y-05 radius-md border-1px border-gray-50 bg-gtwo-low text-on-gtwo-low text-bold border-gray-90"
+            style="box-shadow: 1px 2px 2px black;"
+            onclick="switchDisturbance('0')"
+          >
+            ALL
+          </button>
+            
+              
+              
+              
+              
+            
+          <button
+            id="dist-btn-1"
+            class="usa-button usa-button--unstyled margin-right-1 margin-bottom-1 text-no-underline padding-x-1 padding-y-05 radius-md border-1px border-gray-50 bg-gtwo-low text-on-gtwo-low "
+            
+            onclick="switchDisturbance('1')"
+          >
+            1
+          </button>
+          </div>
         </div>
       </div>
-
-      <!-- Updated "None" state container to mimic the multi-line mobile grid -->
-      <div id="menu-atl-7d0" class="gtwo-menu width-full pointer-events-none opacity-0 z-0" style="grid-column: 1; grid-row: 1;">
+      
+      <div id="menu-atl-2d1" class="gtwo-menu width-full pointer-events-none opacity-0 z-0" style="grid-column: 1; grid-row: 1;">
+        
         <div class="display-flex flex-column tablet:flex-row flex-align-center flex-justify-center padding-y-05 font-sans-sm">
-          
-          <!-- Stays on Line 1 on mobile -->
-          <span class="text-bold tablet:margin-right-1 margin-bottom-1 tablet:margin-bottom-0">Disturbances:</span>
-          
-          <!-- Drops to Line 2 on mobile with identical vertical spacing as the buttons -->
-          <span class="text-bold margin-bottom-1 tablet:margin-bottom-0">None</span>
-          
+          <span class="text-bold tablet:margin-right-1 margin-bottom-1">Disturbances:</span>
+          <div class="display-flex flex-wrap flex-justify-center margin-bottom-1 tablet:margin-bottom-0">
+            
+              
+              
+              
+            
+          <button
+            id="dist-btn-0"
+            class="usa-button usa-button--unstyled margin-right-1 margin-bottom-1 text-no-underline padding-x-1 padding-y-05 radius-md border-1px border-gray-50 bg-gtwo-low text-on-gtwo-low "
+            
+            onclick="switchDisturbance('0')"
+          >
+            ALL
+          </button>
+            
+              
+              
+              
+              
+            
+          <button
+            id="dist-btn-1"
+            class="usa-button usa-button--unstyled margin-right-1 margin-bottom-1 text-no-underline padding-x-1 padding-y-05 radius-md border-1px border-gray-50 bg-gtwo-low text-on-gtwo-low text-bold border-gray-90"
+            style="box-shadow: 1px 2px 2px black;"
+            onclick="switchDisturbance('1')"
+          >
+            1
+          </button>
+          </div>
+        </div>
+      </div>
+      
+      <div id="menu-atl-7d0" class="gtwo-menu width-full pointer-events-none opacity-0 z-0" style="grid-column: 1; grid-row: 1;">
+        
+        <div class="display-flex flex-column tablet:flex-row flex-align-center flex-justify-center padding-y-05 font-sans-sm">
+          <span class="text-bold tablet:margin-right-1 margin-bottom-1">Disturbances:</span>
+          <div class="display-flex flex-wrap flex-justify-center margin-bottom-1 tablet:margin-bottom-0">
+            
+              
+              
+              
+            
+          <button
+            id="dist-btn-0"
+            class="usa-button usa-button--unstyled margin-right-1 margin-bottom-1 text-no-underline padding-x-1 padding-y-05 radius-md border-1px border-gray-50 bg-gtwo-low text-on-gtwo-low text-bold border-gray-90"
+            style="box-shadow: 1px 2px 2px black;"
+            onclick="switchDisturbance('0')"
+          >
+            ALL
+          </button>
+            
+              
+              
+              
+              
+            
+          <button
+            id="dist-btn-1"
+            class="usa-button usa-button--unstyled margin-right-1 margin-bottom-1 text-no-underline padding-x-1 padding-y-05 radius-md border-1px border-gray-50 bg-gtwo-low text-on-gtwo-low "
+            
+            onclick="switchDisturbance('1')"
+          >
+            1
+          </button>
+          </div>
+        </div>
+      </div>
+      
+      <div id="menu-atl-7d1" class="gtwo-menu width-full pointer-events-none opacity-0 z-0" style="grid-column: 1; grid-row: 1;">
+        
+        <div class="display-flex flex-column tablet:flex-row flex-align-center flex-justify-center padding-y-05 font-sans-sm">
+          <span class="text-bold tablet:margin-right-1 margin-bottom-1">Disturbances:</span>
+          <div class="display-flex flex-wrap flex-justify-center margin-bottom-1 tablet:margin-bottom-0">
+            
+              
+              
+              
+            
+          <button
+            id="dist-btn-0"
+            class="usa-button usa-button--unstyled margin-right-1 margin-bottom-1 text-no-underline padding-x-1 padding-y-05 radius-md border-1px border-gray-50 bg-gtwo-low text-on-gtwo-low "
+            
+            onclick="switchDisturbance('0')"
+          >
+            ALL
+          </button>
+            
+              
+              
+              
+              
+            
+          <button
+            id="dist-btn-1"
+            class="usa-button usa-button--unstyled margin-right-1 margin-bottom-1 text-no-underline padding-x-1 padding-y-05 radius-md border-1px border-gray-50 bg-gtwo-low text-on-gtwo-low text-bold border-gray-90"
+            style="box-shadow: 1px 2px 2px black;"
+            onclick="switchDisturbance('1')"
+          >
+            1
+          </button>
+          </div>
         </div>
       </div>
 
@@ -717,6 +835,94 @@ document.addEventListener('DOMContentLoaded', function() {
 
           
 
+          
+  <g class="storm-system cursor-pointer" 
+    data-name="Disturbance 1: 10% Chance of Cyclone Formation in 48 Hours"
+    data-risk="low"
+    data-prob="10"
+    data-details="
+  
+  <b>As of 11:00 AM EST Sun Dec 27 2026...</b><br>Central Subtropical Atlantic (AL95):<br>A gale-force non-tropical low pressure system is currently located more than 1000 miles to the northeast of the northern Leeward Islands. This system is gradually losing its frontal structure, but the current shower and thunderstorm activity is limited and not sufficently organized. Environmental conditions appear only marginally conducive for some additional development over the next couple of days before stronger upper-level winds affect the system, ending its chances of development. The next Special Tropical Weather Outlook will be issued by 11 AM EST (1600 UTC) Monday. For additional information on this system including gale warnings, please see High Seas Forecasts issued by the National Weather Service.<br>* Formation chance through 48 hours...low...10 percent.. <br>* Formation chance through 7 days...low...10 percent..<br>
+"
+    data-action="switchDisturbance:1">
+  
+    
+      
+    <circle cx="1246" cy="747" r="24" stroke="none" fill="transparent" pointer-events="all" />
+      
+    
+  
+  </g>
+   
+        </svg>
+          
+      </div>
+
+      <div id="view-atl-2d1" class="gtwo-layer position-absolute top-0 left-0 width-full height-full pointer-events-none opacity-0 z-0">
+        <img 
+          srcset="
+            /xgtwo/resize/xgtwo_atl_2d1_w1920.png 1920w,
+            /xgtwo/resize/xgtwo_atl_2d1_w1600.png 1600w,
+            /xgtwo/resize/xgtwo_atl_2d1_w1366.png 1366w,
+            /xgtwo/resize/xgtwo_atl_2d1_w1024.png 1024w,
+            /xgtwo/resize/xgtwo_atl_2d1_w768.png 768w,
+            /xgtwo/resize/xgtwo_atl_2d1_w640.png 640w,
+            /xgtwo/resize/xgtwo_atl_2d1_w400.png 400w,
+            /xgtwo/resize/xgtwo_atl_2d1_w320.png 320w
+          "
+          sizes="
+            (width <= 320px) 320px,
+            (width <= 400px) 400px,
+            (width <= 640px) 640px,
+            (width <= 768px) 768px,
+            (width <= 1024px) 1024px,
+            (width <= 1366px) 1366px,
+            (width <= 1600px) 1600px,
+            (width <= 1920px) 1920px,
+            1024px"
+          src="/xgtwo/resize/xgtwo_atl_2d1_w1024.png" 
+          alt="2 Day Background" 
+          class="width-full height-full"
+        >
+        <svg viewBox="0 0 1920 1449" preserveAspectRatio="none" class="layer-svg position-absolute top-0 left-0 width-full height-full z-200">
+
+          
+            
+  <g class="nav-system cursor-pointer" 
+    data-nav-title="Return to All Disturbances" 
+    onclick="switchDisturbance('0')">
+    <rect x="0" y="136" width="1920" height="1135" stroke="none" fill="transparent" pointer-events="all" />
+  </g>
+
+          
+
+          
+
+          
+
+           
+            
+            
+              
+                
+                  
+  <g class="storm-system cursor-pointer" 
+    data-name="Disturbance 1: 10% Chance of Cyclone Formation in 48 Hours"
+    data-risk="low"
+    data-prob="10"
+    data-details="
+  
+  <b>As of 11:00 AM EST Sun Dec 27 2026...</b><br>Central Subtropical Atlantic (AL95):<br>A gale-force non-tropical low pressure system is currently located more than 1000 miles to the northeast of the northern Leeward Islands. This system is gradually losing its frontal structure, but the current shower and thunderstorm activity is limited and not sufficently organized. Environmental conditions appear only marginally conducive for some additional development over the next couple of days before stronger upper-level winds affect the system, ending its chances of development. The next Special Tropical Weather Outlook will be issued by 11 AM EST (1600 UTC) Monday. For additional information on this system including gale warnings, please see High Seas Forecasts issued by the National Weather Service.<br>* Formation chance through 48 hours...low...10 percent.. <br>* Formation chance through 7 days...low...10 percent..<br>
+"
+    data-action="switchDisturbance:0">
+  
+    <circle cx="965" cy="723" r="50" fill="transparent" pointer-events="all" />
+  
+  </g>
+
+                
+              
+            
              
         </svg>
           
@@ -762,6 +968,112 @@ document.addEventListener('DOMContentLoaded', function() {
 
           
 
+          
+  <g class="storm-system cursor-pointer" 
+    data-name="Disturbance 1: 10% Chance of Cyclone Formation in 7 Days"
+    data-risk="low"
+    data-prob="10"
+    data-details="
+  
+  <b>As of 11:00 AM EST Sun Dec 27 2026...</b><br>Central Subtropical Atlantic (AL95):<br>A gale-force non-tropical low pressure system is currently located more than 1000 miles to the northeast of the northern Leeward Islands. This system is gradually losing its frontal structure, but the current shower and thunderstorm activity is limited and not sufficently organized. Environmental conditions appear only marginally conducive for some additional development over the next couple of days before stronger upper-level winds affect the system, ending its chances of development. The next Special Tropical Weather Outlook will be issued by 11 AM EST (1600 UTC) Monday. For additional information on this system including gale warnings, please see High Seas Forecasts issued by the National Weather Service.<br>* Formation chance through 48 hours...low...10 percent.. <br>* Formation chance through 7 days...low...10 percent..<br>
+"
+    data-action="switchDisturbance:1">
+  
+    
+      
+    <circle cx="1246" cy="747" r="24" stroke="none" fill="transparent" pointer-events="all" />
+      
+    
+      
+    <polygon points="1265,798,1263,798,1261,799,1259,799,1257,799,1255,799,1253,799,1251,800,1249,800,1247,800,1244,799,1242,799,1240,799,1237,799,1235,798,1233,798,1230,798,1228,797,1225,796,1223,796,1220,795,1217,794,1215,794,1212,793,1209,792,1207,791,1204,790,1201,789,1199,788,1196,787,1193,785,1190,784,1187,783,1184,781,1182,780,1179,778,1176,777,1173,775,1170,774,1167,772,1164,770,1162,769,1159,767,1156,765,1153,763,1150,761,1147,759,1144,757,1141,755,1138,753,1136,751,1133,749,1130,747,1127,745,1124,742,1121,740,1119,738,1116,735,1113,733,1110,731,1108,728,1105,726,1102,723,1100,721,1097,718,1095,715,1092,713,1090,710,1087,707,1085,705,1083,702,1080,699,1078,696,1076,694,1074,691,1071,688,1069,685,1067,682,1066,679,1064,676,1062,673,1060,671,1058,668,1057,665,1055,662,1054,659,1052,656,1051,653,1050,650,1048,647,1047,644,1046,641,1045,638,1045,635,1044,632,1043,629,1043,626,1042,623,1042,620,1041,617,1041,614,1041,611,1041,608,1041,605,1041,602,1041,599,1042,596,1042,593,1043,590,1043,587,1044,584,1045,582,1046,579,1047,576,1048,573,1049,571,1050,568,1051,566,1053,563,1054,561,1056,558,1057,556,1059,554,1061,552,1063,549,1064,547,1066,545,1068,543,1070,542,1072,540,1075,538,1077,537,1079,535,1082,534,1084,533,1086,531,1089,530,1091,529,1094,528,1097,528,1099,527,1102,526,1105,526,1108,526,1111,526,1114,525,1117,526,1120,526,1123,526,1126,527,1129,527,1132,528,1135,529,1139,530,1142,531,1145,532,1148,534,1152,535,1155,537,1159,538,1162,540,1165,542,1169,544,1172,546,1175,548,1179,550,1182,553,1186,555,1189,558,1192,560,1196,563,1199,565,1202,568,1206,571,1209,573,1212,576,1216,579,1219,582,1222,585,1225,588,1229,590,1232,593,1235,596,1238,599,1241,602,1244,605,1247,608,1249,611,1252,614,1255,617,1258,619,1260,622,1263,625,1265,628,1268,631,1270,633,1273,636,1275,638,1277,641,1279,643,1281,646,1283,648,1285,651,1287,653,1289,655,1290,657,1292,659,1293,661,1295,663,1296,665,1297,667,1299,669,1300,671,1301,673,1302,674,1303,676,1304,678,1305,679,1306,681,1306,683,1307,684,1308,686,1308,687,1309,689,1309,690,1310,692,1310,693,1311,695,1311,696,1311,698,1312,699,1312,700,1312,702,1312,703,1312,705,1312,706,1312,707,1312,709,1312,710,1312,712,1312,713,1312,715,1312,716,1312,717,1312,719,1311,720,1311,722,1311,723,1311,725,1310,727,1310,728,1310,730,1310,731,1309,733,1309,735,1309,736,1308,738,1308,740,1307,742,1307,743,1306,745,1306,747,1305,749,1305,750,1304,752,1304,754,1303,756,1303,757,1302,759,1301,761,1301,762,1300,764,1299,766,1298,767,1298,769,1297,771,1296,772,1295,774,1294,775,1293,777,1292,778,1291,780,1290,781,1289,782,1288,784,1286,785,1285,786,1284,787,1283,789,1281,790,1280,791,1278,792,1277,793,1275,794,1274,794,1272,795,1270,796,1269,797,1267,797,1265,798" stroke="none" fill="transparent" pointer-events="all" />
+      
+    
+  
+  </g>
+   
+        </svg>
+          
+      </div>
+
+      <div id="view-atl-7d1" class="gtwo-layer position-absolute top-0 left-0 width-full height-full pointer-events-none opacity-0 z-0">
+        <img 
+          srcset="
+            /xgtwo/resize/xgtwo_atl_7d1_w1920.png 1920w,
+            /xgtwo/resize/xgtwo_atl_7d1_w1600.png 1600w,
+            /xgtwo/resize/xgtwo_atl_7d1_w1366.png 1366w,
+            /xgtwo/resize/xgtwo_atl_7d1_w1024.png 1024w,
+            /xgtwo/resize/xgtwo_atl_7d1_w768.png 768w,
+            /xgtwo/resize/xgtwo_atl_7d1_w640.png 640w,
+            /xgtwo/resize/xgtwo_atl_7d1_w400.png 400w,
+            /xgtwo/resize/xgtwo_atl_7d1_w320.png 320w
+          "
+          sizes="
+            (width <= 320px) 320px,
+            (width <= 400px) 400px,
+            (width <= 640px) 640px,
+            (width <= 768px) 768px,
+            (width <= 1024px) 1024px,
+            (width <= 1366px) 1366px,
+            (width <= 1600px) 1600px,
+            (width <= 1920px) 1920px,
+            1024px"
+          src="/xgtwo/resize/xgtwo_atl_7d1_w1024.png" 
+          alt="7 Day Background" 
+          class="width-full height-full"
+        >
+        <svg viewBox="0 0 1920 1449" preserveAspectRatio="none" class="layer-svg position-absolute top-0 left-0 width-full height-full z-200">
+
+          
+            
+  <g class="nav-system cursor-pointer" 
+    data-nav-title="Return to All Disturbances" 
+    onclick="switchDisturbance('0')">
+    <rect x="0" y="136" width="1920" height="1135" stroke="none" fill="transparent" pointer-events="all" />
+  </g>
+
+          
+
+          
+  <g class="nav-system cursor-pointer" 
+    data-nav-title="View Pacific Outlook" 
+    onclick="switchBasin('pac')">
+    <polygon points="0,898,21,909,26,911,28,917,43,926,62,928,72,939,77,939,85,945,100,951,107,955,117,955,132,962,145,968,150,970,162,974,177,976,207,963,215,965,222,969,228,972,235,976,241,983,249,994,269,1008,277,1012,292,1012,301,1016,309,1020,318,1020,324,1024,333,1026,343,1028,350,1022,352,1022,354,1026,354,1037,367,1048,371,1054,386,1067,388,1075,386,1086,386,1090,399,1099,405,1095,409,1095,409,1101,416,1101,422,1105,431,1111,431,1118,448,1126,467,1128,474,1137,484,1139,484,1147,491,1152,510,1143,506,1135,499,1128,503,1126,510,1122,512,1116,518,1112,527,1111,533,1119,538,1124,535,1131,542,1139,546,1145,552,1156,557,1165,552,1167,559,1175,555,1179,557,1184,557,1203,555,1209,559,1216,557,1224,553,1228,548,1239,538,1239,531,1243,531,1254,525,1254,521,1260,527,1262,521,1269,0,1269" stroke="none" fill="transparent" pointer-events="all" />
+  </g>
+
+
+          
+
+           
+            
+            
+              
+                
+                  
+  <g class="storm-system cursor-pointer" 
+    data-name="Disturbance 1: 10% Chance of Cyclone Formation in 7 Days"
+    data-risk="low"
+    data-prob="10"
+    data-details="
+  
+  <b>As of 11:00 AM EST Sun Dec 27 2026...</b><br>Central Subtropical Atlantic (AL95):<br>A gale-force non-tropical low pressure system is currently located more than 1000 miles to the northeast of the northern Leeward Islands. This system is gradually losing its frontal structure, but the current shower and thunderstorm activity is limited and not sufficently organized. Environmental conditions appear only marginally conducive for some additional development over the next couple of days before stronger upper-level winds affect the system, ending its chances of development. The next Special Tropical Weather Outlook will be issued by 11 AM EST (1600 UTC) Monday. For additional information on this system including gale warnings, please see High Seas Forecasts issued by the National Weather Service.<br>* Formation chance through 48 hours...low...10 percent.. <br>* Formation chance through 7 days...low...10 percent..<br>
+"
+    data-action="switchDisturbance:1">
+  
+    
+      
+    <circle cx="1246" cy="747" r="24" stroke="none" fill="transparent" pointer-events="all" />
+      
+    
+      
+    <polygon points="1265,798,1263,798,1261,799,1259,799,1257,799,1255,799,1253,799,1251,800,1249,800,1247,800,1244,799,1242,799,1240,799,1237,799,1235,798,1233,798,1230,798,1228,797,1225,796,1223,796,1220,795,1217,794,1215,794,1212,793,1209,792,1207,791,1204,790,1201,789,1199,788,1196,787,1193,785,1190,784,1187,783,1184,781,1182,780,1179,778,1176,777,1173,775,1170,774,1167,772,1164,770,1162,769,1159,767,1156,765,1153,763,1150,761,1147,759,1144,757,1141,755,1138,753,1136,751,1133,749,1130,747,1127,745,1124,742,1121,740,1119,738,1116,735,1113,733,1110,731,1108,728,1105,726,1102,723,1100,721,1097,718,1095,715,1092,713,1090,710,1087,707,1085,705,1083,702,1080,699,1078,696,1076,694,1074,691,1071,688,1069,685,1067,682,1066,679,1064,676,1062,673,1060,671,1058,668,1057,665,1055,662,1054,659,1052,656,1051,653,1050,650,1048,647,1047,644,1046,641,1045,638,1045,635,1044,632,1043,629,1043,626,1042,623,1042,620,1041,617,1041,614,1041,611,1041,608,1041,605,1041,602,1041,599,1042,596,1042,593,1043,590,1043,587,1044,584,1045,582,1046,579,1047,576,1048,573,1049,571,1050,568,1051,566,1053,563,1054,561,1056,558,1057,556,1059,554,1061,552,1063,549,1064,547,1066,545,1068,543,1070,542,1072,540,1075,538,1077,537,1079,535,1082,534,1084,533,1086,531,1089,530,1091,529,1094,528,1097,528,1099,527,1102,526,1105,526,1108,526,1111,526,1114,525,1117,526,1120,526,1123,526,1126,527,1129,527,1132,528,1135,529,1139,530,1142,531,1145,532,1148,534,1152,535,1155,537,1159,538,1162,540,1165,542,1169,544,1172,546,1175,548,1179,550,1182,553,1186,555,1189,558,1192,560,1196,563,1199,565,1202,568,1206,571,1209,573,1212,576,1216,579,1219,582,1222,585,1225,588,1229,590,1232,593,1235,596,1238,599,1241,602,1244,605,1247,608,1249,611,1252,614,1255,617,1258,619,1260,622,1263,625,1265,628,1268,631,1270,633,1273,636,1275,638,1277,641,1279,643,1281,646,1283,648,1285,651,1287,653,1289,655,1290,657,1292,659,1293,661,1295,663,1296,665,1297,667,1299,669,1300,671,1301,673,1302,674,1303,676,1304,678,1305,679,1306,681,1306,683,1307,684,1308,686,1308,687,1309,689,1309,690,1310,692,1310,693,1311,695,1311,696,1311,698,1312,699,1312,700,1312,702,1312,703,1312,705,1312,706,1312,707,1312,709,1312,710,1312,712,1312,713,1312,715,1312,716,1312,717,1312,719,1311,720,1311,722,1311,723,1311,725,1310,727,1310,728,1310,730,1310,731,1309,733,1309,735,1309,736,1308,738,1308,740,1307,742,1307,743,1306,745,1306,747,1305,749,1305,750,1304,752,1304,754,1303,756,1303,757,1302,759,1301,761,1301,762,1300,764,1299,766,1298,767,1298,769,1297,771,1296,772,1295,774,1294,775,1293,777,1292,778,1291,780,1290,781,1289,782,1288,784,1286,785,1285,786,1284,787,1283,789,1281,790,1280,791,1278,792,1277,793,1275,794,1274,794,1272,795,1270,796,1269,797,1267,797,1265,798" stroke="none" fill="transparent" pointer-events="all" />
+      
+    
+  
+  </g>
+
+                
+              
+            
              
         </svg>
           
@@ -989,7 +1301,7 @@ document.addEventListener('DOMContentLoaded', function() {
             
           
             
-              <option value="es" disabled>Español (Unavailable)</option>
+              <option value="es" >Español</option>
             
           
         </select>
@@ -1057,7 +1369,8 @@ Weather Outlooks will be issued as conditions warrant.
         
     <div id="two-atl-en" class="two-layer display-none">
       <div class="teletype-scroller">
-        <pre class="teletype-content border-2px border-base-light padding-2 font-mono-3xs tablet:font-mono-sm" aria-live="polite">ZCZC MIATWOAT ALL<br>TTAA00 KNHC DDHHMM<br><br>Tropical Weather Outlook<br>NWS National Hurricane Center Miami FL<br>700 PM EST Mon Nov 30 2026<br><br>For the North Atlantic...Caribbean Sea and the Gulf of America:<br><br>Tropical cyclone formation is not expected during the next 7 days.<br><br>This is the last regularly scheduled Tropical Weather Outlook of the <br>2026 Atlantic Hurricane Season. Routine issuance of the Tropical <br>Weather Outlook will resume on May 15, 2027. During the off-season, <br>Special Tropical Weather Outlooks will be issued as conditions <br>warrant.<br><br>$$<br>Forecaster Adams<br>NNNN<br><br></pre>
+        <pre class="teletype-content border-2px border-base-light padding-2 font-mono-3xs tablet:font-mono-sm" aria-live="polite">ZCZC MIATWOAT ALL<br>TTAA00 KNHC DDHHMM<br><br>Special Tropical Weather Outlook<br>NWS National Hurricane Center Miami FL<br>1100 AM EST Sun Dec 27 2026<br><br>For the North Atlantic...Caribbean Sea and the Gulf of America:<br><br>Special Tropical Weather Outlook issued to discuss the potential for <br>subtropical development over the central Subtropical Atlantic.<br><br>1. Central Subtropical Atlantic (AL95):<br>A gale-force non-tropical low pressure system is currently located <br>more than 1000 miles to the northeast of the northern Leeward <br>Islands. This system is gradually losing its frontal structure, but <br>the current shower and thunderstorm activity is limited and not <br>sufficently organized. Environmental conditions appear only <br>marginally conducive for some additional development over the next <br>couple of days before stronger upper-level winds affect the system, <br>ending its chances of development. The next Special Tropical Weather <br>Outlook will be issued by 11 AM EST (1600 UTC) Monday. For <br>additional information on this system including gale warnings, <br>please see High Seas Forecasts issued by the National Weather <br>Service.<br>* Formation chance through 48 hours...low...10 percent.<br>* Formation chance through 7 days...low...10 percent.<br>
+<br><br>High Seas Forecasts issued by the National Weather Service<br>can be found under AWIPS header NFDHSFAT1, WMO header FZNT01 <br>KWBC, and online at ocean.weather.gov/shtml/NFDHSFAT1.php<br><br><br>Forecaster Papin/Brown<br><br></pre>
       </div>
           
             
@@ -1072,7 +1385,7 @@ Weather Outlooks will be issued as conditions warrant.
         
     <div id="two-atl-es" class="two-layer display-none">
       <div class="teletype-scroller">
-        <pre class="teletype-content border-2px border-base-light padding-2 font-mono-3xs tablet:font-mono-sm" aria-live="polite">843 <br />ACCA62 KNHC 302312<br />TWOSAT<br /><br />Perspectiva de tiempo tropical<br />Centro Nacional de Huracanes del SNM Miami FL<br />700 PM EST lunes 30 de noviembre de 2026<br /><br />Para el Atlántico Norte...Mar Caribe y el Golfo de América<br /><br />No se espera la formación de ciclones tropicales durante los<br />próximos 7 días.<br /><br />Esta es la última Perspectiva de Tiempo Tropical regularmente<br />programada de la Temporada de Huracanes del Atlántico 2026. La<br />emisión de rutina de la Perspectiva de Tiempo Tropical se reanudará<br />el 15 de mayo de 2027. Durante la baja temporada, se emitirán<br />Perspectivas de Tiempo Tropical cuando las condiciones lo<br />justifiquen.<br /><br />$$<br />Pronosticador Adams<br /><br /><br /><br /><br />*** Este producto ha sido procesado automáticamente utilizando un<br />programa de traducción y puede contener omisiones y errores. El<br />Servicio Nacional de Meteorología no puede garantizar la precisión<br />del texto convertido. De haber alguna duda, el texto en inglés es<br />siempre la versión autorizada. ***</pre>
+        <pre class="teletype-content border-2px border-base-light padding-2 font-mono-3xs tablet:font-mono-sm" aria-live="polite">156 <br />ACCA62 KNHC 271600<br />TWOSAT<br /><br />Perspectiva Especial de Tiempo Tropical<br />Centro Nacional de Huracanes del SNM Miami FL<br />1100 AM EST domingo 27 de diciembre de 2026<br /><br />Para el Atlántico Norte...Mar Caribe y el Golfo de América<br /><br />Perspectiva Especial de Tiempo Tropical emitida para discutir el<br />potencial de desarrollo subtropical sobre el Atlántico Subtropical<br />central.<br /><br />Atlántico Subtropical Central (AL95): Un sistema de baja presión no<br />tropical con fuerza de tormenta se encuentra actualmente a más de<br />1000 millas al noreste de las Islas de Sotavento del norte. Este<br />sistema está perdiendo gradualmente su estructura frontal, pero la<br />actividad actual de aguaceros y tormentas eléctricas es limitada y<br />no lo suficientemente organizada. Las condiciones ambientales<br />parecen solo marginalmente propicias para algún desarrollo adicional<br />en los próximos dos días antes de que vientos de nivel alto más<br />fuertes afecten al sistema, poniendo fin a sus probabilidades de<br />desarrollo. La próxima Perspectiva Especial de Tiempo Tropical se<br />emitirá antes de las 11 AM EST (1600 UTC) del lunes. Para<br />información adicional sobre este sistema, incluyendo avisos de<br />galerna, por favor vea Pronósticos de Alta Mar emitidos por el<br />Servicio Nacional de Meteorología.<br />* Probabilidad de formación hasta 48 horas...baja...10 por ciento.<br />* Probabilidad de formación hasta 7 días...baja...10 por ciento.<br /><br />&&<br />Los pronósticos de alta mar emitidos por el Servicio Nacional de<br />Meteorología se pueden encontrar bajo el encabezado de AWIPS<br />NFDHSFAT1, el encabezado de la OMM FZNT01 KWBC, y en línea en<br />ocean.weather.gov/shtml/NFDHSFAT1.php<br /><br />$$<br />Pronosticador Papin/Brown<br /><br /><br /><br /><br />*** Este producto ha sido procesado automáticamente utilizando un<br />programa de traducción y puede contener omisiones y errores. El<br />Servicio Nacional de Meteorología no puede garantizar la precisión<br />del texto convertido. De haber alguna duda, el texto en inglés es<br />siempre la versión autorizada. ***</pre>
       </div>
           
             
